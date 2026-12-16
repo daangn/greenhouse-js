@@ -45,8 +45,8 @@ __metadata:
   linkType: hard
 
 "@babel/cli@npm:^7.28.3":
-  version: 7.28.3
-  resolution: "@babel/cli@npm:7.28.3"
+  version: 7.29.20
+  resolution: "@babel/cli@npm:7.29.20"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.28"
     "@nicolo-ribaudo/chokidar-2": "npm:2.1.8-no-fsevents.3"
@@ -65,9 +65,9 @@ __metadata:
     chokidar:
       optional: true
   bin:
-    babel: ./bin/babel.js
-    babel-external-helpers: ./bin/babel-external-helpers.js
-  checksum: 10c0/69e557eea9f4549c39e6b2d656f46c8f58bea5e9d169cd3388da416a6031477a316f63127017c67a3d5b8b01e2336d036f4b9b8eaf81c1f37f948d9f8a03df6c
+    babel: bin/babel.js
+    babel-external-helpers: bin/babel-external-helpers.js
+  checksum: 10c0/ad7259c3e33d5d2e7dd869a72904ba32dc4c6f1563a0455eebf66397fdaad05e507955705fb12378cae22fdc1272489b26919e647fc537d8211fa8af63c48cd3
   languageName: node
   linkType: hard
 
